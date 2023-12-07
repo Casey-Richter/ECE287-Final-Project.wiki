@@ -1,0 +1,1 @@
+This converts the FPGA clock to a VGA clock. The FPGA is a 50MHz and the VGA clock is 25MHz. We need to reduce it to the 25MHz clock and this updates the game. This was needed to use the VGA_Controller and this was from (https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog).
