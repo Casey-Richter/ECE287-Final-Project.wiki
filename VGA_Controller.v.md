@@ -1,0 +1,3 @@
+This code is the vga we used for our project and we took a VGA from a different project that is called "snake-game-FPGA-Verilog"( https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog)
+
+[a different project that is called "snake-game-FPGA-Verilog"( https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog ).](a different project that is called "snake-game-FPGA-Verilog"( https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog ).)
