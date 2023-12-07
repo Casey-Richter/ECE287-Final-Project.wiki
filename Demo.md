@@ -1,3 +1,0 @@
-Demo of the Project:
-                    
-
