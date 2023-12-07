@@ -1,0 +1,1 @@
+This file creates the text on the screen, it shows the WIN and LOSE text and this will be called on the main SpaceInvaders.v file. This just draws/creates the text.
