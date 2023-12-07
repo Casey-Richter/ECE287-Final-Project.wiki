@@ -1,0 +1,1 @@
+This file is the main module that controls everything and implements other modules. This module creates the players, text, and clk_converter, VGA_Controller modules. This also creates the white border around the screen so you know where the borders are at.
