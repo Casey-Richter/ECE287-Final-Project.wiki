@@ -1,1 +1,1 @@
-Some ways we can improve the game or add to the game is to have the aliens shooting back at the player. Implement having 3 lives and more levels to the game. Another thing we can improve is the bullet precision and the implementation of the bullet.
+One way we can improve the game or add to the game is to have the aliens shooting back at the player. We can also implement player lives and more levels to the game. Another thing we can improve is the bullet precision and the implementation of the bullet.
