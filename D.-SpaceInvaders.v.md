@@ -1,1 +1,1 @@
-This file is the main module that controls everything and implements other modules. This module creates the players, text, and clk_converter, VGA_Controller modules. This also creates the white border around the screen so you know where the borders are at.
+This file is the main module that controls everything and implements other modules. This module creates the players, text, and clk_converter, VGA_Controller modules. This also creates the white border around the screen and the win/lose scenarios. Finally, this assigns all of the colors to the aliens, screen, player, etc.
