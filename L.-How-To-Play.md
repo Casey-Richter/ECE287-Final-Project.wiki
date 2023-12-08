@@ -1,6 +1,8 @@
 How to Play:
-Flip Switch 0 to on or up.
-Flip Switch 0 down to reset the game.
+
+Flip Switch 0 to on (up).
+
+Flip Switch 0 to off (down) to reset the game.
 
 Button (key(4)) makes the player go left.
 
