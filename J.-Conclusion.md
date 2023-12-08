@@ -1,1 +1,1 @@
-uuuu
+Our purpose and goal was to make a game with a FPGA board. The game we were trying create is a mimic of the popular game "Space Invaders". The goal was to create a player that can shoot and move back and forth on the screen. Another goal was to create aliens or objects where we are able to shoot down and implement collisions. We had a goal to have the aliens be able to shoot back but with more time we would like to have the aliens shoot back at the player to add more difficulty to the game.
